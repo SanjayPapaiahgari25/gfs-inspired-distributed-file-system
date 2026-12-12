@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+
+# Runtime logs
+*.log
+/log_file.txt
+
+# Chunk server runtime data
+/1/*
+/2/*
+/3/*
+/4/*
+
+# Client runtime data
+/Client/*
+
+# Preserve directory structure
+!.gitkeep
